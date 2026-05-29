@@ -1,0 +1,204 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+.menu li {
+    float: left;
+    list-style: none;
+    margin: 10px 25px;
+}
+
+.blok-menu {
+    overflow: hidden;
+    background: #444;
+    box-shadow: 0px 13px 17px -6px #000000;
+}
+
+.menu {
+    margin: 0 auto;
+    display: table;
+}
+
+    .menu li a {
+        font: 18px Verdana, Arial, Helvetica, sans-serif;
+        color: #fff;
+        text-decoration: none;
+    }
+
+        .menu li a:hover {
+            font: 18px Verdana, Arial, Helvetica, sans-serif;
+            color: #ccc;
+            border-bottom: 1px dotted #ccc;
+        }
+
+.logo {
+    margin: 0 auto;
+    width: 200px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+    /*.logo img {
+        -moz-border-radius: 200px; 
+        -webkit-border-radius: 200px; 
+        -khtml-border-radius: 200px; 
+        -o-border-radius: 200px; 
+        -ms-border-radius: 200px; 
+        -icab-border-radius: 200px;
+        border-radius: 200px; 
+    }*/
+
+.content {
+    width: 700px;
+    margin: 0 auto;
+    padding: 20px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, .3), -23px 0 20px -23px rgba(0, 0, 0, .8), 23px 0 20px -23px rgba(0, 0, 0, .8), 0 0 40px rgba(0, 0, 0, .1) inset;
+}
+
+    .content h2 {
+        font: 30px Verdana, Arial, Helvetica, sans-serif;
+        color: #444;
+        text-align: center;
+    }
+
+    .content p {
+        font: 14px Verdana, Arial, Helvetica, sans-serif;
+        color: #444;
+        text-indent: 20px;
+    }
+
+    .content img {
+        box-shadow: 0.4em 0.4em 5px rgba(122,122,122,0.5);
+    }
+
+.footer {
+    width: 100%;
+    text-align: center;
+    margin-top: 20px;
+}
+
+    .footer p, .footer a {
+        font: 14px Verdana, Arial, Helvetica, sans-serif;
+        color: #444;
+    }
+
+    .footer a {
+        text-decoration: none;
+        border-bottom: 1px dotted #444;
+    }
+
+        .footer a:hover {
+            text-decoration: none;
+            border: 0px;
+        }
+
+.rightpic {
+    float: right;
+    margin: 0 0 15px 1000px;
+}
+
+.titles{
+	width: 140px;
+	float: left;
+}
+
+.table {
+    font-family: "Lucida Sans Unicode", "Lucida Grande", Sans-Serif;
+    font-size: 14px;
+    width: 640px;
+    text-align: left;
+    border-collapse: collapse;
+    background: #131c68;
+    margin: 10px;
+  }
+  .table th {
+    color: #EDB749;
+    border-bottom: 1px solid #37B5A5;
+    padding: 12px 17px;
+  }
+  .table td {
+    color: #CAD4D6;
+    border-bottom: 1px solid #37B5A5;
+    border-right:1px solid #37B5A5;
+    padding: 7px 17px;
+  }
+  .table tr:last-child td {
+    border-bottom: none;
+  }
+  .table td:last-child {
+    border-right: none;
+  }
+  .table tr:hover td {
+    text-decoration: underline;
+  }
+
+details {
+    display: block;
+    background: #edf2f7;
+    width: 500px;
+    box-shadow: 0 10px 15px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 1.5rem;
+}
+
+summary::-webkit-details-marker {
+    display: none;
+}
+
+summary::-moz-list-bullet {
+    list-style-type: none;
+}
+
+summary::marker {
+    display: none;
+}
+
+summary {
+    display: block;
+    padding: .3em 1em .3em .9em;
+    border-bottom: 1px solid #e2e8f0;
+    font-size: 1.4em;
+    cursor: pointer;
+    position: relative;
+}
+
+    summary:before {
+        top: .4em;
+        right: .3em;
+        color: transparent;
+        background: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBkPSJNMTYuNTkgOC41OUwxMiAxMy4xNyA3LjQxIDguNTkgNiAxMGw2IDYgNi02eiIvPjxwYXRoIGQ9Ik0wIDBoMjR2MjRIMHoiIGZpbGw9Im5vbmUiLz48L3N2Zz4=") no-repeat 50% 50% / 1em 1em;
+        width: 1em;
+        height: 1em;
+        content: "";
+        position: absolute;
+        transition: transform .5s;
+    }
+
+details[open] > summary:before {
+    transform: scale(1,-1);
+}
+
+summary ~ * {
+    padding: 0 1em 10px 1.4em;
+}
+
+details[open] summary ~ * {
+    animation: sweep .5s ease-in-out;
+}
+
+@keyframes sweep {
+    0% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+summary:focus {
+    outline: 0;
+    box-shadow: inset 0 0 1px rgba(0,0,0,0.3), inset 0 0 2px rgba(0,0,0,0.3);
+}

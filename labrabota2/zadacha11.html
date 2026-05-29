@@ -1,0 +1,39 @@
+<html>
+<head>
+    <title>Лаб.работы</title>
+    <meta http-equiv="Content-Type"content="text/html; charset=utf-8">
+    <link rel="stylesheet" type="text/css" href="../CSS/style.css">          
+    </head>
+    <body>
+    <div class="blok-menu">
+    <ul class="menu">
+        <li><a href="../site.html">О городе</a></li>
+        <li><a href="../attractions.html">Достопримечательности</a></li>
+        <li><a href="../relaxation.html">Отдых в городе</a></li>
+        <li><a href="../map.html">Карта города</a></li>
+        <li><a href="../connection.html">Партнёры</a></li>
+        <li><a href="../feedback.html">Обратная связь</a></li>
+        <li><a href="../laba.html">Лаб.работы</a></li>
+    </ul>
+    </div>
+    <div class="logo">
+    <img src="../image/logo.png">
+    </div>
+    <div class="content">
+        <h2>Лабораторная работа №2</h2>
+        <center><h1>Задача №11</h1></center>
+    <script>
+        var num1 = +prompt('Введите целое число: ', '');
+        var num2 = 0, digit;
+        while (num1 > 0) {
+         digit = num1 % 10; 
+         num1 = num1 / 10 ^ 0; 
+         num2 = num2 * 10;
+         num2 = num2 + digit; 
+        }
+        alert( '"Обратное" ему число: ' + num2 );
+    </script>
+    <p><a href="../laba.html">Обратно к списку задач</a></p>
+    </div>
+    </body>
+    </html>

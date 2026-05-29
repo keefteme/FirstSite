@@ -1,0 +1,63 @@
+<html>
+<head>
+    <title>Лаб.работы</title>
+    <meta http-equiv="Content-Type"content="text/html; charset=utf-8">
+    <link rel="stylesheet" type="text/css" href="../CSS/style.css">          
+    </head>
+    <body>
+    <div class="blok-menu">
+    <ul class="menu">
+        <li><a href="../site.html">О городе</a></li>
+        <li><a href="../attractions.html">Достопримечательности</a></li>
+        <li><a href="../relaxation.html">Отдых в городе</a></li>
+        <li><a href="../map.html">Карта города</a></li>
+        <li><a href="../connection.html">Партнёры</a></li>
+        <li><a href="../feedback.html">Обратная связь</a></li>
+        <li><a href="../laba.html">Лаб.работы</a></li>
+    </ul>
+    </div>
+    <div class="logo">
+    <img src="../image/logo.png">
+    </div>
+    <div class="content">
+        <h2>Лабораторная работа №2</h2>
+        <center><h1>Задача №10</h1></center>
+    <script>
+        var month = prompt('Введите число от 1 до 12', '');
+        switch (true) {
+         case month == 12 || (month <= 2 && month >= 1):
+         alert( 'Зима' );
+         break;
+         case month >= 3 && month <= 5:
+         alert( 'Весна' );
+         break;
+         case month >= 6 && month <= 8:
+         alert( 'Лето' );
+         break;
+         case month >= 9 && month <= 11:
+         alert( 'Осень' );
+         break;
+         default:
+         alert( 'Такого дня нет' );
+        }
+    </script>
+    <script>
+        var num = 30;
+        switch (num) {
+        case 25:
+        alert( '25' );
+        break;
+        case 10:
+        case 20:
+        case 30:
+        case 40:
+        alert( 'От 1 до 4-х десятков' );
+        break;
+        default:
+        alert( 'Числа нет в базе' );
+        }
+    </script>
+    <p><a href="../laba.html">Обратно к списку задач</a></p>
+    </div>
+    </body>
+    </html>
